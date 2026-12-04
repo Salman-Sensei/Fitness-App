@@ -152,8 +152,7 @@ You are free to use, modify, and distribute it for educational purposes.
 
 If you have questions, suggestions, or collaboration ideas:
 
-- **GitHub**: https://github.com/Salman-Sensei  
-- **Repository**: https://github.com/Salman-Sensei/Fitness-App  
+- **GitHub**: https://github.com/rajabisman and Salman-Sensei  
 
 Feel free to open an issue or submit a pull request.
 
